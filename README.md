@@ -94,7 +94,7 @@ Data source reference:
 
 ## Notes / 注意事項
 
-- 本專案包含大型壓縮檔與大型 CSV 檔案；若上傳至 GitHub，建議評估是否使用 Git LFS 或 GitHub Releases 存放大型資料。
+- 本專案包含大型壓縮檔與大型 CSV 檔案。
 - 部分路徑搜尋與導航功能可能需要網路連線以取得 OpenStreetMap 相關資料。
 - 若在 Windows 執行，遇到中文檔名或 CSV 編碼問題時，請確認文字編碼設定為 UTF-8。
 - 若部署至雲端環境，請確認記憶體容量足以載入大型事故合併檔。
