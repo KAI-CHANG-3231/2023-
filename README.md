@@ -21,7 +21,7 @@ This project contains code and datasets for analyzing 2023 Taiwan road traffic a
 
 - 2023 年臺灣各縣市交通事故數量統計與互動式地圖。
 - 事故資料欄位與變數內容檢視。
-- 交通事故搜尋演算法比較，包括 buffer analysis、nearest neighbor、KD-tree、R-tree 等方法。
+- 交通事故搜尋資料結構比較，包括 buffer analysis、nearest neighbor、KD-tree、R-tree 等方法。
 - 路徑導航與事故熱點接近警示示範。
 - 空間分析與視覺化輸出，包含 DBSCAN、KMeans、KDE、HAC 等分析結果。
 - 縣市邊界與臺灣行政區域地理資料，可支援事故分布圖與熱區分析。
